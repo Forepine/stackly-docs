@@ -20,15 +20,47 @@ A digital visiting card (vCard) is a small web page about you or your business, 
 
 | Step | What you add |
 |---|---|
-| **Template** | A starting design. Some templates are premium and need a paid plan. |
-| **Identity** | Profile photo, **Cover Banner Image URL**, **Subdomain Handle / Slug** (required), **Full Name** (required) and **Bio & Short Headline**. You can also choose a [custom domain](./workspace/custom-domains). |
+| **Template** | A starting design for your industry, such as **Real Estate**, **Restaurants & Cafés**, **Salon & Beauty** or **Doctors & Health**. It adds a layout, colours and sample buttons, stats and services. Your own text is never overwritten. |
+| **Identity** | Profile photo, **Cover Banner Image URL**, **Subdomain Handle / Slug** (required), **Full Name** (required) and **Bio & Short Headline**. You can also choose a [custom domain](./workspace/custom-domains): your card then opens at `yourdomain.com/me/yourname`, with no extra DNS record. |
 | **Contact & Work** | **Job Title / Designation**, **Company / Brand Name**, **Official Website**, **Mobile Phone Number**, **WhatsApp Number**, **Work Email Address** and **Office / Business Address**. |
 | **Highlights** | A **Main call to action** button (WhatsApp, Call, Link or Email), **Trust stats** like "500+ Happy clients", and **Services & pricing**. |
 | **Links & Promos** | Buttons and promo cards with a title, link, badge and image. Turn on **Require Email to Unlock (Lead Gate)** to ask for an email first. |
 | **Socials** | Instagram, LinkedIn, X / Twitter, WhatsApp, Facebook, YouTube, GitHub, Telegram and TikTok. |
-| **Appearance** | Layout (**Classic**, **Spotlight**, **Executive**, **Editorial**, **Glass**), button style, colours, font and photo shape. You can also turn **Show Brand Deals & Inquiries Button** on or off, and remove the watermark. |
+| **Appearance** | Under **Layout & buttons**, pick a layout (see below), button style, colours, font and photo shape. You can also turn **Show Brand Deals & Inquiries Button** on or off, and remove the watermark. |
 
 4. Click **Publish Card**.
+
+On a smaller screen, tap **Live Preview** to see your card.
+
+### Layouts
+You can change the layout any time under **Appearance**, without changing your template.
+
+| Layout | Looks like |
+|---|---|
+| **Classic** | Banner, centred profile, stacked cards |
+| **Spotlight** | Tall photo, name over the image |
+| **Executive** | Business-card header, contacts side by side |
+| **Editorial** | No banner, big serif name |
+| **Glass** | Frosted panels over a gradient |
+| **Bento** | Rounded cover, links as a grid of tiles |
+| **Poster** | Full photo, huge name, numbered links |
+| **Terminal** | Code-editor window |
+| **Luxe** | Thin frame, arch photo, spaced capitals |
+| **Pop** | Bold borders, hard shadows, colour blocks |
+
+### Pro templates
+On the Free plan, some templates have a **PRO** tag. You can try them in the editor, but you need a paid plan to publish. When you publish, choose **See paid plans** or **Choose a free template**.
+
+## See which links get clicked
+1. On the card, click the **clicks** badge, or open the card's menu and click **Link performance**.
+2. Pick **7D**, **30D** or **90D**.
+
+You see **Card views**, **Link clicks**, **People who clicked**, **Click-through** and, for email-gated links, **Leads**. Below that: clicks per day, each link's clicks and click-through, **Top countries** and **Devices**.
+
+<Shot id="vcards/performance" title="Card performance sheet with the stat tiles and Link performance list" />
+
+- A visitor clicking the same link again within 30 days counts once. Bots are left out.
+- Link clicks don't use up your card's view limit.
 
 ## What people see
 - Your photo, name, title, company and bio
@@ -58,4 +90,5 @@ To change a card, click **Edit**, make your changes, then click **Save Changes**
 ## Troubleshooting
 - **"You have reached your vCard limit"** → Delete a card you don't use or [upgrade your plan](./account/billing-and-plans).
 - **The handle is taken** → Try a different **Subdomain Handle / Slug**.
-- **Custom domain card doesn't open** → Add the wildcard DNS record shown in the form.
+- **Custom domain card doesn't open** → Check the domain is verified on the **Domains** page.
+- **Can't publish, "Publish this Pro template"** → Upgrade, or click **Choose a free template**.

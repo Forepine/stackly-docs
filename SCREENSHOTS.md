@@ -2,7 +2,7 @@
 
 Save each screenshot at the path shown (`.png`, `.webp` or `.jpg`) and it replaces the placeholder in that guide automatically.
 Desktop shots: browser window about 1440px wide, light mode. Phone shots: marked (phone).
-**79 screenshots** across the guides.
+**91 screenshots** across the guides.
 
 
 ## API keys  ·  `/account/api-keys`
@@ -147,3 +147,35 @@ Desktop shots: browser window about 1440px wide, light mode. Phone shots: marked
 ## Stack Notes  ·  `/workspace/stack-notes`
 - [ ] `static/img/docs/workspace/notes-list.png`: Stack notes page with coloured note cards and the status tabs
 - [ ] `static/img/docs/workspace/notes-form.png`: New note form with colour, priority, tasks and collaborators
+
+## Help and feedback  ·  `/account/help-and-feedback`
+- [ ] `static/img/docs/account/help-page.png`: Help & feedback page with the topic choices and message box
+
+## A tour of your dashboard  ·  `/getting-started/dashboard-tour`
+- [ ] `static/img/docs/getting-started/section-tabs.png`: A Grow page with the Campaigns, Personal Links, Retargeting Pixels and UTM Builder tabs at the top
+
+## Retargeting pixels  ·  `/grow/retargeting-pixels`
+- [ ] `static/img/docs/grow/pixels-add.png`: Retargeting Pixels page with the Add a pixel form
+- [ ] `static/img/docs/grow/pixels-on-link.png`: Retargeting & conversions section on the link form with two pixels selected
+
+## Conversion tracking  ·  `/insights/conversions`
+- [ ] `static/img/docs/insights/conversions.png`: Conversions page with totals, the daily chart and the links table
+
+## Portfolio  ·  `/portfolio`
+- [ ] `static/img/docs/portfolio/public-page.png`: A live portfolio page with profile, highlight reel and project grid
+- [ ] `static/img/docs/portfolio/template-picker.png`: The New portfolio window with template filters and previews
+- [ ] `static/img/docs/portfolio/editor.png`: Portfolio editor with the profile card, tabs and the live preview
+
+## Digital visiting cards  ·  `/visiting-cards`
+- [ ] `static/img/docs/vcards/performance.png`: Card performance sheet with the stat tiles and Link performance list
+
+## Try the Agency view (sandbox)  ·  `/workspace/agency-sandbox`
+- [ ] `static/img/docs/workspace/agency-sandbox.png`: Dashboard in the Agency sandbox with the sandbox banner and sample clients
+
+## Clients  ·  `/workspace/clients`
+- [ ] `static/img/docs/workspace/clients-page.png`: Clients page with the client list and White-label reports card
+- [ ] `static/img/docs/workspace/client-switcher.png`: The client switcher open in the left menu
+- [ ] `static/img/docs/workspace/clients-overview.png`: Clients panel on the Dashboard with the client table and recent work
+
+## Integrations  ·  `/workspace/integrations`
+- [ ] `static/img/docs/workspace/integrations-setup.png`: Slack alerts setup with the Channel, Alerts and Test steps and the Summary panel

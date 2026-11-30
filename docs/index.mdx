@@ -16,7 +16,9 @@ hide_table_of_contents: true
     <a href="/grow/event-pages">Create an event page</a>
     <a href="/grow/personal-links">Send personal links</a>
     <a href="/insights/analytics">Read your analytics</a>
+    <a href="/portfolio">Build a portfolio</a>
     <a href="/workspace/custom-domains">Use your own domain</a>
+    <a href="/account/help-and-feedback">Contact support</a>
   </div>
 </div>
 
@@ -39,15 +41,30 @@ hide_table_of_contents: true
   { icon: 'Eye', title: 'What visitors see', to: '/links/what-visitors-see', description: 'The page people get in each situation.' },
 ]} />
 
+<h2 className="hc-section">Pages you can share</h2>
+
+<CardGrid cards={[
+  { icon: 'IdCard', title: 'Visiting cards', to: '/visiting-cards', description: 'A digital business card with 10 layouts and link stats.' },
+  { icon: 'LayoutTemplate', title: 'Portfolio', to: '/portfolio', description: 'Your work or CV on one page, from 48 templates.' },
+  { icon: 'CalendarDays', title: 'Event pages', to: '/grow/event-pages', description: 'RSVP, map pin, calendar buttons and paid entry.' },
+  { icon: 'Users', title: 'Event guests', to: '/grow/event-guests', description: 'Approve guests, waitlist and guest emails.' },
+]} />
+
 <h2 className="hc-section">Grow</h2>
 
 <CardGrid cards={[
   { icon: 'Megaphone', title: 'Campaigns', to: '/grow/campaigns', description: 'One link per channel, results side by side.' },
-  { icon: 'CalendarDays', title: 'Event pages', to: '/grow/event-pages', description: 'A page with RSVP, map and calendar buttons.' },
-  { icon: 'Users', title: 'Event guests', to: '/grow/event-guests', description: 'Approve guests, waitlist and guest emails.' },
   { icon: 'Send', title: 'Personal links', to: '/grow/personal-links', description: 'A link per person, so you know who opened it.' },
+  { icon: 'Crosshair', title: 'Retargeting pixels', to: '/grow/retargeting-pixels', description: 'Add your Meta or Google pixel to a short link.' },
   { icon: 'Tags', title: 'UTM builder', to: '/grow/utm-builder', description: 'Tag links for Google Analytics, the same way every time.' },
-  { icon: 'IdCard', title: 'Visiting cards', to: '/visiting-cards', description: 'A digital business card people can save.' },
+]} />
+
+<h2 className="hc-section">For agencies</h2>
+
+<CardGrid cards={[
+  { icon: 'Building2', title: 'Clients', to: '/workspace/clients', description: 'A workspace per client, overview, email reports and your branding.' },
+  { icon: 'Receipt', title: 'Client billing', to: '/workspace/client-billing', description: 'Invoices and retainers, paid to your UPI or bank.' },
+  { icon: 'FlaskConical', title: 'Try the Agency view', to: '/workspace/agency-sandbox', description: 'Explore with sample clients before you upgrade.' },
 ]} />
 
 <h2 className="hc-section">Insights, CRM and workspace</h2>
@@ -59,6 +76,7 @@ hide_table_of_contents: true
   { icon: 'Folder', title: 'Collections', to: '/workspace/collections', description: 'Group links, for example one folder per client.' },
   { icon: 'Globe', title: 'Custom domains', to: '/workspace/custom-domains', description: 'Short links on go.yourbrand.com.' },
   { icon: 'Settings', title: 'Account and settings', to: '/account/profile', description: 'Profile, team, billing, API keys and more.' },
+  { icon: 'LifeBuoy', title: 'Help and feedback', to: '/account/help-and-feedback', description: 'Ask a question or report a problem.' },
 ]} />
 
-Can't find what you need? See the [FAQ](/faq) or write to [contact@stackly.in](mailto:contact@stackly.in).
+Can't find what you need? See the [FAQ](/faq), use [Help & feedback](/account/help-and-feedback) in the app, or write to [contact@stackly.in](mailto:contact@stackly.in).

@@ -13,21 +13,23 @@ const sidebars: SidebarsConfig = {
       items: ['links/create-a-link', 'links/link-options', 'links/manage-links', 'links/qr-codes', 'links/bulk-links', 'links/what-visitors-see'],
     },
     'visiting-cards',
+    { type: 'category', label: 'Event pages', collapsed: false, items: ['grow/event-pages', 'grow/event-guests'] },
+    'portfolio',
     {
       type: 'category', label: 'Grow', collapsed: false,
-      items: ['grow/campaigns', 'grow/event-pages', 'grow/event-guests', 'grow/personal-links', 'grow/retargeting-pixels', 'grow/utm-builder'],
+      items: ['grow/campaigns', 'grow/personal-links', 'grow/retargeting-pixels', 'grow/utm-builder'],
     },
     { type: 'category', label: 'Insights', collapsed: false, items: ['insights/analytics', 'insights/reports', 'insights/conversions'] },
     { type: 'category', label: 'CRM', collapsed: false, items: ['crm/leads', 'crm/brand-deals', 'crm/smart-openers'] },
     {
       type: 'category', label: 'Workspace', collapsed: false,
-      items: ['workspace/client-billing', 'workspace/collections', 'workspace/stack-notes', 'workspace/custom-domains', 'workspace/integrations', 'workspace/browser-extension'],
+      items: ['workspace/clients', 'workspace/client-billing', 'workspace/agency-sandbox', 'workspace/collections', 'workspace/stack-notes', 'workspace/custom-domains', 'workspace/integrations', 'workspace/browser-extension'],
     },
     {
       type: 'category', label: 'Account & settings', collapsed: false,
       items: [
         'account/profile', 'account/password-and-security', 'account/team-members', 'account/billing-and-plans',
-        'account/api-keys', 'account/audit-logs', 'account/data-retention', 'account/refer-and-earn',
+        'account/api-keys', 'account/audit-logs', 'account/data-retention', 'account/refer-and-earn', 'account/help-and-feedback',
       ],
     },
     'faq',

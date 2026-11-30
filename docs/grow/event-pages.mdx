@@ -13,16 +13,18 @@ An event page is one short link, like `stackly.in/event/diwali-tasting-k7x2`. It
 - An agency sends the webinar's Zoom link only to people who register.
 
 ## Create an event page
-1. In the left menu, under **Grow**, click **Event Pages**, then **New event**.
+1. In the left menu, click **Event Pages**, then **New event**.
    <Shot id="events/new-form" title="The New event page form with cover, name, dates and Event options" />
 2. **Cover:** click the picture button to upload a JPG, PNG or WebP (under 5 MB). Or click the link button, paste an image link (an Unsplash page works) and click **Use**.
 3. Type the **Event name**.
 4. Pick **Start** and **End**. Moving the start moves the end too, so the length stays the same.
 5. Click the time zone box to change it. Search any time zone by city, country or offset, such as `GMT+5:30`.
 6. Click **Add event location** and type one of these:
-   - a venue address (guests get an **Open in Maps** link)
-   - a Google Maps link (guests see the place on a map)
+   - a venue name or address: pick it from the suggestions, then drag the pin or tap the map to set the exact spot
+   - an address as you typed it: press <kbd>Enter</kbd> (guests get an **Open in Maps** link)
    - a Zoom, Meet, Teams or YouTube link (guests get it after they register)
+
+   Turn on **Show address only after registering** to show the place and map only to registered guests.
 7. Click **Add description**.
 8. Click **Theme** and pick one of 17 themes in **Simple**, **Bold**, **Celebrate**, **Nature** and **Pattern** (or click shuffle). Then pick a **Color** and a title **Font**.
 9. In the top-right menu, choose **Public** or **Private**.
@@ -34,19 +36,38 @@ An event page is one short link, like `stackly.in/event/diwali-tasting-k7x2`. It
 |---|---|
 | **Category** | Helps people find public events on Discover. |
 | **Registration** | Guests leave their name and email. Turn off if no sign-up is needed. |
-| **Require approval** | You approve each guest. |
+| **Require approval** | You approve each guest. (Not available with paid entry.) |
+| **Paid entry** | Guests pay an entry fee to register. See [take entry fees](#take-entry-fees). <PlanBadge plan="Growth" /> |
 | **Capacity** | **Unlimited**, or a number. When full, new guests join a waitlist. |
 | **Ask for phone (WhatsApp)** | Guests must add a phone number. |
 | **Show who's going** | Shows first names and initials of guests on the page, like "Riya, Kabir and 16 others". |
 | **Registration questions** | Your own questions, such as Instagram ID, company or T-shirt size. See [registration questions](./event-guests#ask-guests-your-own-questions). |
 | **Hosted by** | Add co-hosts or partners. The first name is the main host. |
 | **Button** | A button to tickets, a store or a landing page, with your own text. |
-| **Event link** | Pick your [custom domain](../workspace/custom-domains) and the part after `/event/`. Leave it empty to make one from the name. |
+| **Event link** | Pick your [custom domain](../workspace/custom-domains) and the part after `/event/`. Leave it empty to make one from the name. You can only set this when you create the event. |
 | **Hide "Made with Stackly"** | Removes the Stackly badge. <PlanBadge plan="Growth" /> |
 
 **Public** events are listed on Discover and can show up in Google. **Private** events are unlisted: only people with the link can see them and register.
 
 For approvals and the waitlist, see [Manage event guests](./event-guests).
+
+## Take entry fees <PlanBadge plan="Growth" /> {#take-entry-fees}
+Fees go straight to your own Razorpay account (UPI, cards, netbanking). Stackly doesn't hold the money.
+
+1. In **Event options**, keep **Registration** on and turn on **Paid entry**.
+2. If Razorpay isn't connected, the **Connect Razorpay** window opens:
+   1. In your Razorpay Dashboard, go to **Account & Settings** → **API keys** → **Generate Key**.
+   2. Paste the **Key ID** and **Key Secret** into Stackly.
+   3. Recommended: add the webhook. In Razorpay's **Webhooks** tab, click **Add New Webhook**, paste the link Stackly shows, set a secret, tick `payment.captured` and save. Paste the same secret in **Webhook secret (optional)**.
+   4. Click **Connect**.
+3. Click **Set price** and type the fee (₹1 or more).
+4. Save the event.
+
+In the guest list, guests show **Paid ₹X**, **Payment pending** or **Refunded**. If someone paid in cash or by bank transfer, click **Let in**.
+
+:::tip
+To test without real money, use a Razorpay test key (it starts with `rzp_test_`). Live keys need Razorpay KYC.
+:::
 
 ## Find your events
 - Switch between **Upcoming** and **Past**, or use **Search events**.
@@ -81,5 +102,6 @@ Use the **Live** / **Off** switch at the top of the event. While it's **Off**, t
 
 ## Troubleshooting
 - **New event is greyed out** → You've hit your plan's limit or your trial ended. Click **Upgrade plan**.
-- **No map on the page** → Use a Google Maps link as the location.
+- **No map on the page** → Pick the place from the suggestions, or use a Google Maps link.
+- **Paid entry is locked** → It's on Growth and higher plans.
 - **Not on Discover** → Check the event is **Public**, **Live** and hasn't ended.
