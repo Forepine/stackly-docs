@@ -27,7 +27,9 @@ DNS settings live at the company where you bought your domain. You add one recor
 Where to add it:
 - **GoDaddy**: open **My Products**, find the domain and open its **DNS** settings, then add a new record.
 - **Hostinger**: in hPanel, open **Domains**, pick the domain, then open its DNS settings and add a record.
-- **Cloudflare**: open the domain, go to **DNS** → **Records** and click **Add record**. Set the proxy to **DNS only** (grey cloud).
+- **Cloudflare**: open the domain, go to **DNS** → **Records** and click **Add record**. You can leave the proxy on **Proxied** (orange cloud).
+
+<Shot id="workspace/domains-cloudflare-dns" title="Cloudflare DNS records with a CNAME record for track pointing to stackly.in" caption={<>Example in Cloudflare: the <code>track</code> subdomain has a <code>CNAME</code> record pointing to <code>stackly.in</code>.</>} />
 
 Sometimes the card also asks for one or two **TXT** records (under "Also add these records"). Add them the same way. They prove the domain is yours and let us set up HTTPS.
 
@@ -53,7 +55,6 @@ When you remove a domain, every short link on it stops working until you add the
 - Statuses: **Waiting for DNS** (record not found yet), **Verified** (ready to use) and **DNS check failed** (record missing or wrong).
 
 ## Troubleshooting
-- **Check DNS fails on Cloudflare** → The record is set to **Proxied** (orange cloud), which hides the CNAME. Click the cloud so it turns grey (**DNS only**), save, then click **Check DNS** again.
 - **Status says DNS check failed** → Check all three fields, wait a while, then click **Check DNS** again. A DNS change can take up to 24–48 hours to work everywhere.
 - **Visitors see "This domain isn't set up yet", or you get "Your Custom domain is not active"** → The domain is paused. Turn its **Live** switch back on.
 - **My domain isn't in the Domain list** → It isn't verified yet. Finish the DNS step first.
