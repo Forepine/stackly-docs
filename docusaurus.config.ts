@@ -4,6 +4,9 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 // Stackly Help Center: plain-language guides for every part of the app, styled like stackly.in
 
+// The public API spec (stackly-api: src/openapi). Override to point the reference at a local or dev API.
+const OPENAPI_URL = process.env.STACKLY_OPENAPI_URL || 'https://stackly.in/api/openapi.json';
+
 const config: Config = {
   title: 'Stackly Help Center',
   tagline: 'Step-by-step guides for every part of Stackly, with screenshots',
@@ -51,6 +54,33 @@ const config: Config = {
     ],
   ],
 
+  plugins: [
+    [
+      // API reference at /api, rendered by Scalar from the live OpenAPI spec (colours follow this site)
+      '@scalar/docusaurus',
+      {
+        label: 'API',
+        route: '/api',
+        showNavLink: false,
+        cdn: 'https://cdn.jsdelivr.net/npm/@scalar/api-reference@1.87.0',
+        configuration: {
+          url: OPENAPI_URL,
+          metaData: { title: 'Stackly API reference', description: 'Create short links in bulk, read clicks and manage links from your own app.' },
+          withDefaultFonts: false,
+          hideDarkModeToggle: true,
+          hideModels: true,
+          hideClientButton: false,
+          defaultHttpClient: { targetKey: 'shell', clientKey: 'curl' },
+          authentication: { preferredSecurityScheme: 'apiKey' },
+          documentDownloadType: 'json',
+          showDeveloperTools: 'never',
+          telemetry: false,
+          agent: { disabled: true },
+        },
+      },
+    ],
+  ],
+
   themes: [
     [
       '@easyops-cn/docusaurus-search-local',
@@ -82,6 +112,7 @@ const config: Config = {
         { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guides' },
         { to: '/getting-started/plans-and-limits', label: 'Plans', position: 'left' },
         { to: '/faq', label: 'FAQ', position: 'left' },
+        { to: '/api', label: 'API', position: 'left' },
         
         { href: 'https://stackly.in/signin', label: 'Open Stackly', position: 'right', className: 'navbar-cta' },
       ],
@@ -97,6 +128,7 @@ const config: Config = {
             { label: 'Welcome to Stackly', to: '/' },
             { label: 'Your first short link', to: '/links/create-a-link' },
             { label: 'Plans and limits', to: '/getting-started/plans-and-limits' },
+            { label: 'API reference', to: '/api' },
           ],
         },
         {

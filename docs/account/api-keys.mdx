@@ -36,7 +36,18 @@ Revoking or deleting a key can't be undone. Any app using the old key stops work
 - Don't paste it in chats, screenshots or website code that visitors can see.
 - If you think someone else has it, rotate it at once.
 
+## For your developer
+- **One header:** send the key as `apiKey` on every request. The key acts as the account owner.
+- **Many links at once:** up to 500 links per request, with a result for each one in the same order. One bad link (a blocked site, a back-half already taken) doesn't stop the others.
+- **Links left:** your developer can check how many links are left this month before a big import. If a request needs more links than are left, nothing is created and they get a "plan limit" error.
+- **Expiry and clicks:** a link made without an end date expires after your plan's default, and each link opens up to your plan's click limit. See [plans and limits](../getting-started/plans-and-limits).
+- **Speed limit:** up to 120 requests a minute per key. Over that, the app is asked to wait a few seconds and try again.
+- **Safe retries:** if a request times out, sending it again with the same retry key doesn't create the links twice.
+- Every request, field and error is listed in the [API reference](pathname:///api), with examples you can copy and a **Test Request** button.
+
 ## Good to know
 - API keys are on Growth and higher plans. On Free and Starter, the page asks you to upgrade.
+- If your account moves down to Free or Starter, existing keys stop working until you upgrade again.
+- Links made through a key count towards your plan's links for the month, the same as links made in the dashboard.
 - Each key has full access to your workspace.
-- Developers can find the reference on the [Stackly API docs page](https://stackly.in/api-docs).
+- Read more about what you can build on the [Stackly API page](https://stackly.in/api-docs-info).
