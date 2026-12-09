@@ -8,12 +8,12 @@ Stackly has six plans: **Free**, **Starter**, **Growth**, **Pro**, **Agency** an
 ## What the limits mean
 | Limit | What it counts |
 |---|---|
-| **Links** | Short links you create. On a paid plan the count starts fresh each time you pay, and every month on a yearly plan. |
-| **Clicks** | Visits each link can get. Every link gets its own click limit from your plan when you create it, and it doesn't reset each month. Add more with a top-up. |
+| **Links** | Short links you create. On a paid plan the count starts fresh each time you pay, and every month on a yearly plan. Need more this month? Buy an extra short links pack. |
+| **Monthly tracked clicks** | Clicks, opens and views saved to your analytics each month, with one pool each for link clicks, event page opens, portfolio views and visiting card views. See [monthly tracked clicks](#monthly-tracked-clicks). |
 | **Link expiry** | How long a new link keeps working when you don't pick an end date: 15 days on Free, 30 on Starter, 180 on Growth, 365 on Pro, Agency and Business. Pick a date under **Expires on** to choose your own. |
 | **Visiting cards** | Digital visiting cards (e-cards). |
 | **Event pages** | Event pages you've made. Free includes 2 in total. |
-| **Portfolios** | [Portfolio](../portfolio) pages, and the unique visitors each one can get. Add more views with a click booster. |
+| **Portfolios** | [Portfolio](../portfolio) pages you can have at once. |
 | **Client workspaces** | Agency plan: one workspace per [client](../workspace/clients). |
 | **Custom domains** | Your own domains for short links. Not on Free or Starter. |
 | **Team members** | People in your workspace, including you. |
@@ -21,6 +21,27 @@ Stackly has six plans: **Free**, **Starter**, **Growth**, **Pro**, **Agency** an
 | **Data retention** | How many days of analytics stay in your dashboard. Older data moves to an archive. See [data retention](../account/data-retention). |
 
 **Business** has custom limits. Click **Talk to sales** on the plans page.
+
+## Monthly tracked clicks
+Your plan gives your account four monthly pools:
+
+| Pool | What it counts |
+|---|---|
+| **Link clicks** | Clicks on all your short links and personal links. |
+| **Event page opens** | Opens of all your event pages. |
+| **Portfolio views** | Views of all your portfolios. |
+| **vCard views** | Views of all your visiting cards. |
+
+- The pools are for the whole account, not for each link or page. On the Agency plan, every client workspace counts against the agency's pools.
+- They start again from zero on the same day as your short-link count.
+- **A grace period at the limit.** On paid plans, links and pages keep working for 7 more days (your plan may set a different number). New clicks aren't added to your analytics during it. On the Free plan there's no grace period, and Free limits don't reset each month: a paused pool stays paused until you upgrade or buy a click pack.
+- **A short Stackly page during the grace period.** People who open a short link or event link see a 3-second "Powered by Stackly" page, then go on to the link. API calls that ask for JSON and bots never see it.
+- **Then a pause.** After the grace period, that pool's links or pages pause: visitors see a short page saying the link is paused. A click pack or a bigger plan switches them back on right away; otherwise they come back at the monthly reset. Nothing is deleted.
+- The account owner gets an email at 80% and at 100% of a pool.
+- To keep tracking after a pool is used up, buy a [click pack](../account/billing-and-plans#buy-more-clicks-click-packs). Its clicks are added to that pool for the rest of the month.
+- **Unlimited** means the plan has no monthly limit for that pool.
+
+See how much of each pool you've used under **Billing** → **Usage**. For each plan's numbers, see the [Pricing page](https://stackly.in/pricing).
 
 ## Features that need a plan
 - **UTM Builder:** Starter and above.
@@ -51,4 +72,5 @@ Free includes **2 event pages in total**. Deleting one doesn't give the slot bac
 
 ## Good to know
 - Plans don't renew on their own. When a paid plan ends, the chip shows your plan name with **Expired**, and you can't create new items until you pay again.
-- At 100% of a limit you'll see **Limit reached**. Upgrade, or for clicks, buy a top-up.
+- At 100% of a creation limit (links, cards, event pages and so on) you'll see **Limit reached**. Upgrade, or for short links, buy an extra short links pack.
+- At 80% and 90% of a monthly click pool you get an email and a banner. At 100% the **Usage** tab shows **Used up** with the date that pool pauses, and once it pauses it shows **Paused** until a click pack, an upgrade or the reset.
