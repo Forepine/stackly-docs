@@ -34,14 +34,26 @@ Your plan gives your account four monthly pools:
 
 - The pools are for the whole account, not for each link or page. On the Agency plan, every client workspace counts against the agency's pools.
 - They start again from zero on the same day as your short-link count.
-- **A grace period at the limit.** On paid plans, links and pages keep working for 7 more days (your plan may set a different number). New clicks aren't added to your analytics during it. On the Free plan there's no grace period, and Free limits don't reset each month: a paused pool stays paused until you upgrade or buy a click pack.
-- **A short Stackly page during the grace period.** People who open a short link or event link see a 3-second "Powered by Stackly" page, then go on to the link. API calls that ask for JSON and bots never see it.
-- **Then a pause.** After the grace period, that pool's links or pages pause: visitors see a short page saying the link is paused. A click pack or a bigger plan switches them back on right away; otherwise they come back at the monthly reset. Nothing is deleted.
-- The account owner gets an email at 80% and at 100% of a pool.
-- To keep tracking after a pool is used up, buy a [click pack](../account/billing-and-plans#buy-more-clicks-click-packs). Its clicks are added to that pool for the rest of the month.
 - **Unlimited** means the plan has no monthly limit for that pool.
 
 See how much of each pool you've used under **Billing** → **Usage**. For each plan's numbers, see the [Pricing page](https://stackly.in/pricing).
+
+### When a pool is used up
+When it's used up, links and pages keep working for a few days with a 3-second Stackly page first (new clicks aren't added to analytics), then pause until you add clicks, upgrade or the monthly reset. On Free they pause at the limit until you upgrade (Free limits don't reset).
+
+| | Paid plans | Free |
+|---|---|---|
+| **Grace period** | Links and pages keep working for your plan's grace days: **7 days** unless your plan sets a different number. The [Pricing page](https://stackly.in/pricing) shows each plan's number. | None. The pool pauses right at the limit. |
+| **During the grace period** | Visitors see a 3-second "Powered by Stackly" page, then go on to the link or page. New clicks still open the link, but they aren't added to your analytics. | — |
+| **Then** | That pool's links or pages pause, and visitors see a short page saying so. | Same pause page. |
+| **What brings them back** | A [click pack](../account/billing-and-plans#buy-more-clicks-click-packs), a bigger plan, or the monthly reset. A click pack or an upgrade works right away. | Only an upgrade. Free limits don't reset each month, and click packs are for paid plans. |
+
+- Each pool works on its own. If your link clicks are used up, your event pages, portfolios and visiting cards keep working normally.
+- Nothing is deleted. Paused links and pages keep their settings and analytics.
+- Bots and API calls that ask for JSON never see the Stackly page. Through the API, a paused link answers `503` with `{ "paused": true }`.
+- The account owner gets an email at 80%, 90% and 100% of a pool, and when it pauses. The dashboard shows a banner too.
+
+**Example:** a Growth account runs a sale and uses up its link clicks on the 20th. Until the 27th, its short links still open after the 3-second Stackly page, but the new clicks don't show up in analytics. On the 27th the links pause. Buying a click pack for **Short links** switches them back on straight away, with full analytics again.
 
 ## Features that need a plan
 - **UTM Builder:** Starter and above.
