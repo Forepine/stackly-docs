@@ -1,0 +1,76 @@
+---
+title: Link cloaking
+description: Keep your short link in the address bar while the destination page is shown. Which pages can be cloaked, how Stackly checks them, and what visitors see if a site stops allowing it.
+---
+
+Normally a short link is a redirect: the visitor taps `go.brand.in/sale`, the browser moves to the destination, and the destination's own address replaces yours in the address bar. With **link cloaking** on, your short link stays in the address bar for the whole visit. The page they see is the same; only the address changes.
+
+An agency builds a festive sale page on a page builder. Its address is `pages.sitebuilder.io/p/urban-threads-festive-sale-2026?ref=ig`. They share `go.urbanthreads.in/festive` with cloaking on, so the client's audience sees the client's own domain from the first tap to the last, and copies the short link when they share it.
+
+## How it works
+When someone opens a cloaked link, Stackly answers with a full-screen page on your short link and loads the destination inside it (in an iframe). Clicks are counted as usual, and any [retargeting pixels](../grow/retargeting-pixels) on the link fire on that page.
+
+Some things still get a normal redirect, so they keep working the way they always have:
+
+| Who opens the link | What happens |
+|---|---|
+| A person in a browser | The destination opens under your short link. |
+| Search engines and link previews (WhatsApp, Slack, LinkedIn and others) | A normal redirect, so previews show the destination's own title and image. |
+| A person on a phone, when the link goes to YouTube, Instagram or a similar app | The app opens, as it does without cloaking. See [open in app](./link-options#open-links-in-the-app). |
+
+## Which pages can be cloaked
+A page can be cloaked only when **both** are true:
+- It starts with `https://`. Browsers block an `http://` page inside an `https://` one.
+- The website allows being shown inside another page. Many don't: Google, GitHub, Amazon, and most login, payment and banking pages tell browsers to refuse.
+
+Pages you build on landing page builders, form tools and course platforms usually allow it, but check each one. Stackly checks for you when you save (see below).
+
+If the link has **Android** and **iOS** pages too, every one of them must pass. On the **Bulk** tab, every destination in the batch must pass.
+
+## Turn on cloaking <PlanBadge plan="Growth" />
+1. Create a link, or click the pencil icon on an existing one.
+2. Open **More options** → **Link cloaking**.
+3. Tick **Cloak this link**.
+4. Click **Create link** (or **Save changes**).
+
+<Shot id="links/cloak-section" title="Link cloaking section under More options with Cloak this link ticked" />
+
+Stackly loads the destination and checks it allows being shown inside another page. If it doesn't, the link isn't saved and you see why. Untick **Cloak this link** to save it as a normal link.
+
+On the **Links** page, a cloaked link shows a **Cloaked** tag. Point at it to see where it opens.
+
+To turn cloaking off, edit the link, untick **Cloak this link** and save. Visitors get a normal redirect from then on.
+
+## If a site stops allowing it later
+Websites can change their settings at any time. While a cloaked link is being visited, Stackly checks the destination again in the background, about once every 15 minutes. If the site now refuses:
+
+- **Visitors never see a blank page.** They see **Opening [site] on its own site** for 3 seconds, with a **Continue now** button, then go straight to the destination. Pixels still fire.
+- **Your link card turns red** on the **Links** page, with a **Cloaking stopped** tag. Point at it to see the site and the date it stopped.
+- In the link form, the **Link cloaking** section says **This website stopped allowing cloaking**.
+
+<Shot id="links/cloak-stopped-card" title="A link card with the red Cloaking stopped tag and its tooltip" />
+
+To fix it, either:
+- edit the link, untick **Cloak this link** and save. The link keeps its clicks and becomes a normal redirect; or
+- create a new link to the same page without cloaking.
+
+If the site allows it again later, Stackly notices on a later check while the link is being visited. The red tag goes away and visitors see the page under your short link again.
+
+## With the API
+Send `"cloak": true` when you create or update a link. The same checks apply, and the API answers with an error message if the plan doesn't include cloaking or the page can't be cloaked. Links returned by the API include `cloak`, and `cloakBlockedAt` with the date the destination stopped allowing it (empty while all is well). See [API keys](../account/api-keys).
+
+## Good to know
+- Cloaking is on **Growth, Pro, Agency and Business**. On Free and Starter the section shows a **Growth** label and an upgrade button.
+- Works on `stackly.in` and on your [custom domains](../workspace/custom-domains).
+- Password, expiry, targeting and the [monthly click limit](./manage-links#monthly-click-limit) work the same way. Visitors see those pages first, before the cloaked page.
+- Pages visitors open **inside** the destination stay under your short link. A link that opens a new tab, or a site that breaks out of the frame, shows that site's own address.
+- Cloaking isn't search-engine cloaking: search engines get a normal redirect to the same page people see, and the cloaked page is marked so it isn't indexed. Cloaked links are for sharing, not for ranking.
+- Some affiliate programs don't allow cloaked or framed links. Check your program's rules before you cloak an affiliate link.
+- Logins, checkouts and cookie banners inside a framed page may not work in some browsers. If something on the page doesn't work when cloaked, turn cloaking off for that link.
+
+## Troubleshooting
+- **"Link cloaking is on the Growth plan and above."** → Upgrade to Growth or higher, or untick **Cloak this link**.
+- **"Only https:// destinations can be cloaked."** → Change the destination to its `https://` address, or untick **Cloak this link**.
+- **"This website doesn't allow being shown inside another page, so it can't be cloaked."** → That site refuses framing. Save the link without cloaking.
+- **"Couldn't reach that website to check it can be cloaked."** → Check the page opens in your browser, then try again.
+- **The card turned red** → The site stopped allowing cloaking. See [if a site stops allowing it later](#if-a-site-stops-allowing-it-later).

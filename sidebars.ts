@@ -10,7 +10,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category', label: 'Links', collapsed: false,
-      items: ['links/create-a-link', 'links/link-options', 'links/manage-links', 'links/qr-codes', 'links/bulk-links', 'links/what-visitors-see'],
+      items: ['links/create-a-link', 'links/link-options', 'links/manage-links', 'links/qr-codes', 'links/bulk-links', 'links/link-cloaking', 'links/what-visitors-see'],
     },
     'visiting-cards',
     { type: 'category', label: 'Event pages', collapsed: false, items: ['grow/event-pages', 'grow/event-guests'] },
