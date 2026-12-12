@@ -1,9 +1,9 @@
 ---
 title: Shorten many links at once
-description: Use the Bulk tab to turn 2 to 25 long links into short links in one go, with the same title, tags and options.
+description: Use the Bulk tab to turn up to 100 long links into short links in one go. Paste them or upload a CSV, and give them the same tags and options.
 ---
 
-Have a list of product pages or blog posts? The **Bulk** tab makes up to 25 short links at once. Example: a clothing shop shortening every item in its new collection for an Instagram story series.
+Have a list of product pages or blog posts? The **Bulk** tab makes up to 25 short links from links you paste, or up to 100 from a CSV file. Example: a clothing shop shortening every item in its new collection for an Instagram story series.
 
 <Shot id="links/bulk-tab" title="Bulk tab with several URLs added to the list" />
 
@@ -11,20 +11,36 @@ Have a list of product pages or blog posts? The **Bulk** tab makes up to 25 shor
 1. In the left menu, click **Links**.
 2. Click **New link**.
 3. At the top right of the form, click **Bulk**.
-4. In **Destination URLs**, paste your links, one per line or separated by commas.
-5. Click **Add to list**. Your links appear below as **N URLs ready**. Click the bin icon to remove one.
+4. Add your links in one of two ways:
+   - **Paste them:** in **Destination URLs**, paste up to 25 links, one per line or separated by commas, then click **Add to list**.
+   - **Upload a CSV:** click **Upload CSV** and choose your file. Up to 100 links are added.
+5. Your links appear below as **N URLs ready**. Click the bin icon to remove one.
 6. Optional: pick a **Domain**.
-7. Type a **Title**. Each link gets a number added: "Summer drop-1", "Summer drop-2" and so on.
+7. Optional: type a **Title**. Each link gets a number added: "Summer drop-1", "Summer drop-2" and so on. Leave it empty and the links have no title.
 8. Optional: add **Tags** and open **More options** for notes, security, targeting or UTM tags. They apply to every link in the batch.
 9. Click **Create N links**.
 
 You're taken back to the **Links** page, where the new links appear.
 
+## Set up your CSV file
+Not sure how to lay it out? Click **Download sample CSV** under **Destination URLs** to get a ready-made file.
+
+- Put each long link on its own row.
+- If your file has a header row, name the link column `url`. Stackly also reads `long url`, `destination`, `link`, `target url` and `original url`.
+- Optional: add a `password` column and an `expiry` column to give a link its own password or end date. Leave a cell empty and that link uses the **Security** settings in the form.
+- Write expiry dates as `2027-06-30` or `30/06/2027` (day first). A date with no time ends at 11:59 PM that day. You can add a time, like `30/06/2027 18:30`.
+- Passwords need at least 6 characters and no spaces.
+- Links with their own password or expiry show **Password** or the date next to them in the list.
+- Other columns, like a title column, are ignored. The title for the whole batch comes from the **Title** box.
+- Links without `https://` at the start, like `example.com/sale`, get it added for you.
+- Save the file as `.csv` and keep it under 512 KB. Excel and Google Sheets both work: use **Download** → **CSV**.
+
 <Shot id="links/bulk-created" title="Links page showing a batch of numbered bulk links" />
 
 ## Good to know
-- You need **2 to 25** links per batch. Each one must start with `https://` or `http://`.
-- Duplicates and broken addresses are skipped, with a warning.
+- You need at least **2** links per batch. You can paste up to **25**, or upload up to **100** from a CSV. Pasted links must start with `https://` or `http://`.
+- Duplicates and broken addresses are skipped, with a warning. If your CSV has more than 100 links, only the first 100 are added.
+- Need more than 100 at once? On Growth and above, your developer can use the [API](../account/api-keys) to make up to 500 links per request.
 - You can't choose the back-halves in bulk. Stackly makes them for you, and they're longer than normal ones. If you want a nice back-half like `/summer-sale`, create that link on the **Single** tab, or edit it afterwards.
 - The same UTM tags are added to every link in the batch.
 - Each link counts toward your plan's link total. If you don't have enough left for the whole batch, nothing is created and you'll see a message.
@@ -33,4 +49,7 @@ You're taken back to the **Links** page, where the new links appear.
 ## Troubleshooting
 - **"Add at least 2 URLs to create links in bulk"** → Add another link, or use the **Single** tab for one.
 - **"You don't have enough limit left…"** → Remove some links from the list, or upgrade your plan.
-- **An error appears when I click Create** → Make sure you clicked **Add to list** after pasting, and that **Title** is filled in.
+- **"You can type up to 25 URLs"** → Remove some links, or put them in a CSV and click **Upload CSV** to add up to 100.
+- **"N rows skipped"** → Those rows have a password with spaces or under 6 characters, or an expiry that's in the past or not a date. The message names the rows. Fix them in your file and upload it again: the links already in the list stay.
+- **"No URLs found in that CSV"** → Put one long link per row, or name the link column `url`. Download the sample CSV to compare.
+- **An error appears when I click Create** → Make sure you clicked **Add to list** after pasting.

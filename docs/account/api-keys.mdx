@@ -38,7 +38,7 @@ Revoking or deleting a key can't be undone. Any app using the old key stops work
 
 ## For your developer
 - **One header:** send the key as `apiKey` on every request. The key acts as the account owner.
-- **Many links at once:** up to 500 links per request, with a result for each one in the same order. One bad link (a blocked site, a back-half already taken) doesn't stop the others.
+- **Many links at once:** up to 500 links per request, with a result for each one in the same order. One bad link (a blocked site, a back-half already taken) doesn't stop the others. One expiry date and one password can be set for every link in the request.
 - **Links left:** your developer can check how many links are left this month before a big import. If a request needs more links than are left, nothing is created and they get a "plan limit" error.
 - **Expiry and clicks:** a link made without an end date expires after your plan's default, and your plan's monthly tracked link clicks are shared by the whole account. When they're used up, links keep working for the plan's grace days, then answer `503` with `{ "paused": true }` until a top-up, an upgrade or the reset. `GET /links/quota` returns them as `linkClicks` (`used`, `limit`, `left`, `tracking`). See [plans and limits](../getting-started/plans-and-limits).
 - **Speed limit:** up to 120 requests a minute per key. Over that, the app is asked to wait a few seconds and try again.
